@@ -1,2 +1,2 @@
 # ST-Planner
-Spatiotemporal local planning for UGVs in dynamic environments.
+The source code will be released upon acceptance of the paper.
